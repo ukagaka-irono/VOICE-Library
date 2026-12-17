@@ -1,0 +1,4 @@
+type=voiceset
+folder=伺々ナニカ音声ライブラリー
+contentsdir=伺々ナニカ音声ライブラリー
+description=■伺々ナニカ音声ライブラリー「単独音」＋「連続音」フ\n■
